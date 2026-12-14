@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+Речь_на_защиту.md
+.DS_Store
+Thumbs.db
